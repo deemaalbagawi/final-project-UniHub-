@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Book Appointment - UniHub</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <h1 class="logo">UniHub</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="events.html">Events</a>
+        <a href="internships.html">Internships</a>
+        <a href="resources.html">Resources</a>
+        <a href="booking.html">Booking</a>
+        <a href="profile.html">Profile</a>
+        <a href="#" id="logoutNav">Logout</a>
+    </nav>
+</header>
+
+<section class="form-container">
+    <h2>Book an Appointment</h2>
+
+    <form id="bookingForm">
+        <input type="text" id="studentName" placeholder="Your Name" required>
+        <input type="email" id="studentEmail" placeholder="Your Email" required>
+        <input type="date" id="appointmentDate" required>
+        <input type="time" id="appointmentTime" required>
+
+        <select id="advisor" required>
+            <option value="">Select Advisor</option>
+            <option value="Dr. Sarah">Dr. Sarah</option>
+            <option value="Dr. Ahmed">Dr. Ahmed</option>
+            <option value="Dr. Lina">Dr. Lina</option>
+        </select>
+
+        <button type="submit">Book Appointment</button>
+    </form>
+</section>
+
+<script src="js/main.js"></script>
+</body>
+</html>
+

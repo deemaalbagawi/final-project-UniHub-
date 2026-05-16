@@ -1,0 +1,276 @@
+/* General Page Styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: lavenderblush;
+}
+
+/* Navigation Bar */
+header {
+    background-color: lightpink;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: darkgreen;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: darkgreen;
+    font-weight: bold;
+}
+
+.login-btn {
+    background-color: lightyellow;
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: mistyrose;
+}
+
+.hero h2 {
+    font-size: 40px;
+    color: darkgreen;
+}
+
+.hero p {
+    font-size: 20px;
+    color: dimgray;
+}
+
+/* Events Preview */
+.events-preview {
+    padding: 40px;
+}
+
+.events-preview h3 {
+    color: darkgreen;
+    font-size: 28px;
+}
+
+.event-card {
+    background-color: lavenderblush;
+    padding: 20px;
+    margin: 15px 0;
+    border-left: 6px solid lightpink;
+    border-radius: 8px;
+}
+
+.event-card button {
+    background-color: lightyellow;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Form Styling */
+.form-container {
+    width: 350px;
+    margin: 60px auto;
+    background-color: lavenderblush;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.form-container input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 2px solid lightpink;
+    border-radius: 5px;
+}
+
+.form-container button {
+    width: 95%;
+    padding: 12px;
+    background-color: lightyellow;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Profile Page */
+.profile-container {
+    width: 400px;
+    margin: 60px auto;
+    background-color: lavenderblush;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.profile-box {
+    text-align: left;
+    margin-top: 20px;
+    background-color: mistyrose;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+#logoutBtn {
+    margin-top: 20px;
+    padding: 12px 20px;
+    background-color: lightpink;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Events Page */
+.events-page {
+    padding: 40px;
+}
+
+.events-page h2 {
+    color: darkgreen;
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.event-card {
+    background-color: lavenderblush;
+    padding: 20px;
+    margin: 15px auto;
+    border-left: 6px solid lightpink;
+    border-radius: 8px;
+    width: 70%;
+}
+
+.event-card h3 {
+    margin: 0;
+    color: darkgreen;
+}
+
+.event-card p {
+    margin: 5px 0;
+}
+
+.event-card button {
+    background-color: lightyellow;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* Internships Page */
+.internships-page {
+    padding: 40px;
+}
+
+.internships-page h2 {
+    color: darkgreen;
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.internship-card {
+    background-color: lavenderblush;
+    padding: 20px;
+    margin: 15px auto;
+    border-left: 6px solid lightyellow;
+    border-radius: 8px;
+    width: 70%;
+}
+
+.internship-card h3 {
+    margin: 0;
+    color: darkgreen;
+}
+
+.internship-card p {
+    margin: 5px 0;
+}
+
+.internship-card button {
+    background-color: lightpink;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* Resources Page */
+.resources-page {
+    padding: 40px;
+}
+
+.resources-page h2 {
+    color: darkgreen;
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.resource-card {
+    background-color: lavenderblush;
+    padding: 20px;
+    margin: 15px auto;
+    border-left: 6px solid darkgreen;
+    border-radius: 8px;
+    width: 70%;
+}
+
+.resource-card h3 {
+    margin: 0;
+    color: darkgreen;
+}
+
+.resource-card p {
+    margin: 5px 0;
+}
+
+.resource-card a {
+    display: inline-block;
+    margin-top: 10px;
+    background-color: lightyellow;
+    padding: 8px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: dimgray;
+    font-weight: bold;
+}
+
+/* Booking Page */
+.form-container select {
+    width: 95%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 2px solid lightpink;
+    border-radius: 5px;
+}
+
+.internship-card-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.internship-text {
+    width: 70%;
+}
+
+.internship-logo {
+    width: 80px;
+    height: auto;
+}
